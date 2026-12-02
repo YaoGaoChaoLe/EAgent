@@ -230,7 +230,7 @@ if ($Files.Count -gt 0) {
     Dbg ("上传文件 {0} 个: {1}" -f $abs.Count, ($abs -join '; ')) 'Cyan'
     $null = CDPCall 'DOM.setFileInputFiles' @{ files = $abs; objectId = $objectId }
     Write-Output "FILES_SET: $($abs.Count)"
-    Start-Sleep -Seconds 3
+    Start-Sleep -Seconds 5
 }
 
 $msgJson = $Message | ConvertTo-Json -Compress
