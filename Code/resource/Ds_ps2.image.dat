@@ -3,7 +3,9 @@
 #   powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{{运行目录}}\2_发送并等待回复.ps1' -MessageB64 '{{运行目录}}\msg.b64'"
 
 # 长文本 + 附带文件
-#   powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{{运行目录}}\2_发送并等待回复.ps1' -Files \"文件名\",\"文件名\" -MessageB64 '{{运行目录}}\msg.b64'"
+#   powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{{运行目录}}\2_发送并等待回复.ps1' -Files "{{文件名_待发送文件}}" -MessageB64 '{{运行目录}}\msg.b64'"
+#       {{文件名_待发送文件}} 例如：'D:\1.jpg','C:\_Project\2.doc','D:\3.ini'
+
 param(
     [string]$Message = "",
     [string]$MessageB64 = "",
@@ -230,7 +232,7 @@ if ($Files.Count -gt 0) {
     Dbg ("上传文件 {0} 个: {1}" -f $abs.Count, ($abs -join '; ')) 'Cyan'
     $null = CDPCall 'DOM.setFileInputFiles' @{ files = $abs; objectId = $objectId }
     Write-Output "FILES_SET: $($abs.Count)"
-    Start-Sleep -Seconds 5
+    Start-Sleep -Seconds 3
 }
 
 $msgJson = $Message | ConvertTo-Json -Compress
