@@ -1,7 +1,8 @@
 最新发布日期_[2026年12月5日]_最新发布日期
 
 更新日志_[
-\n版本号：2026年12月2日，存在严重风控漏洞。现已修复，不要再用这版了，请更新！
+\n版本号：2026年12月2日，存在严重风控漏洞。
+\n现已修复，不要再用这版了，请更新！
 \n https://github.com/YaoGaoChaoLe/EAgent/issues/54
 \n https://github.com/YaoGaoChaoLe/EAgent/releases
 ]_更新日志
