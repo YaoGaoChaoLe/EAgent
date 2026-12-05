@@ -1,18 +1,9 @@
-最新发布日期_[2026年12月2日]_最新发布日期
+最新发布日期_[2026年11月28日]_最新发布日期
 
 更新日志_[
-2026年12月2日
-\n- 默认skill：
-\n    删除 默认自带的网络资源skill
-\n    新增 图片生成skill。（其实是命令行画图，而不是AI模型生图）。
-\n- 文件上传：
-\n    对话框选择文件 改成 拖动上传
-\n    修复漏洞：网页版上传文件，某些含空格路径 会报错。
-\n    修复漏洞：API版上传pdf/excel/doc等 会报错。
-\n- 提示词：
-\n    简化默认系统提示词
-\n    允许调整提示词及自动附加信息
-\n- 【其它】功能：【隐藏命令行窗口】改成：自定义 最小化/正常显示/彻底隐藏。
+\n通知：
+\n用网页版的：建议回退版本到旧版 2026.11.28
+\n最新版的 2026.12.2 可能存在某些设计问题，容易封号。
 ]_更新日志
 
-下载链接_[https://gitee.com/YaoGaoChaoLe/miscellaneous-items/releases/download/2026.12.2/EAgent.zip]_下载链接
+下载链接_[https://gitee.com/YaoGaoChaoLe/miscellaneous-items/releases/download/00000/EAgent.zip]_下载链接
