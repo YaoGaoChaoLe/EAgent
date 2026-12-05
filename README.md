@@ -36,7 +36,7 @@
 - 然后会自动打开 Edge 浏览器。请自行登录后，才能进行下一步操作。
 - 在 EAgent 中点击 `开始新对话` 。等待 Ai 分析提示词...
 - 到你回复它了 —— 用 EAgent 发消息，而**不是用网页版发消息**。 `网页版的唯一作用就是给你看的，而不是发消息的。`
-- 演示视频：[演示视频](https://www.bilibili.com/video/BV1YjykzqE9i/)
+- 演示视频：[BiliBili](https://www.bilibili.com/video/BV1YjykzqE9i/)
 ---
 
 <img width="1396" height="825" alt="2" src="https://github.com/user-attachments/assets/26816735-55d1-407f-a7b6-9610f889f673" />
@@ -45,13 +45,13 @@
 
 ## 4. 声明
 
-- 如果用 `网页版功能`：请合理调整延迟，防止高频对话。因为 **在网页极端高频对话** 可能会被封号,详见 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)。
+- 如果用 `网页版功能`：请合理调整延迟，防止高频对话。**滥用本项目** 可能会被封号,详见 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)。
 
 - 本项目由 `e语言` 编写。它的狗屎编译器会让某安全软件视为病毒，请添加信任。我保证：
     - **1、本项目自身不会带有任何恶意代码，请放心使用。**
     - 2、每次发布新版，我都会附带 **当前最新** 的样本检测报告：
 
-        [微步云沙箱-2026.12.2](https://s.threatbook.com/report/file/29d29de6b8caf4ab92f2c63b089c626b3c01184cc9103bdefbb49c72c4ae7eb0)、[360沙箱-2026.12.2](https://ata.360.net/report/894509010348032)
+        [微步云沙箱-2026.12.5](https://s.threatbook.com/report/file/d92fa2d93591d59ef0cbe5f33388ddbf9d9469b4b9f5a80434945351451b7521)、[360沙箱-2026.12.5](https://ata.360.net/report/895694596118528)
 
 - 轻量级设计，整体仅一个 5 MB都不到exe文件，个人小玩具，仅供学习交流。
 - 本项目始于 2026/10/8，处于开发阶段，欢迎提交 [issue](https://github.com/YaoGaoChaoLe/EAgent/issues)。开源仓库 [在这](https://github.com/YaoGaoChaoLe/EAgent/)，遵循 `GPL-3.0` 协议，你用本项目造成任何结果，作者不负任何责任。。
