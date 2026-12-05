@@ -1,24 +1,9 @@
 最新发布日期_[2026年12月5日]_最新发布日期
 
 更新日志_[
-2026年12月5日
-\n版本 [2026年12月2日] 存在严重 ds 封号问题，现已修复。
-\n经过测试，原因已定位：因自动加一句话【说话只给结论别废话】，导致风控。
-\n这句话可能改它思考链了、然后触发风控、最后封号。我c太神奇了！
-\n
-\n
-\n2026年12月2日 - # 存在严重封号问题
-\n- 默认skill：
-\n    <已回退> 删除 默认自带的网络资源skill
-\n    <已回退> 新增 图片生成skill。（其实是命令行画图，而不是AI模型生图）
-\n- 文件上传：
-\n    对话框选择文件 改成 拖动上传
-\n    修复漏洞：网页版上传文件，某些含空格路径 会报错。
-\n    修复漏洞：API版上传pdf/excel/doc等 会报错。
-\n- 提示词：
-\n    <已回退> 简化默认系统提示词
-\n    允许调整提示词及自动附加信息
-\n- 【其它】功能：【隐藏命令行窗口】改成：自定义 最小化/正常显示/彻底隐藏。
+\n版本号：2026年12月2日，存在严重风控漏洞。现已修复，不要再用这版了，请更新！
+\n https://github.com/YaoGaoChaoLe/EAgent/issues/54
+\n https://github.com/YaoGaoChaoLe/EAgent/releases
 ]_更新日志
 
 下载链接_[https://gitee.com/YaoGaoChaoLe/miscellaneous-items/releases/download/E_Agent_Main/EAgent_%E5%8F%91%E8%A1%8C%E6%96%87%E4%BB%B6.zip]_下载链接
