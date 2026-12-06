@@ -45,7 +45,7 @@
 
 ## 4. 声明
 
-- 如果用 `网页版功能`：请合理调整延迟，防止高频对话。**滥用本项目** 可能会被封号,详见 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)。
+- 如果用 `网页版功能`：请合理调整延迟，防止高频对话。**滥用本项目** 可能会被封号,详见 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)。（梯子，邮箱注册，无限账号，懂得都懂）
 
 - 本项目由 `e语言` 编写。它的狗屎编译器会让某安全软件视为病毒，请添加信任。我保证：
     - **1、本项目自身不会带有任何恶意代码，请放心使用。**
