@@ -8,8 +8,8 @@
 
 ## 2. 起源 —— 为了省钱
 
-- `DeepSeek Harness` 等正规 Agent —— 它们功能都比本项目强大。**但它们都要 API-Key、都要花钱买 token**。
-- `反代` 等不合规的 Agent —— 它们通过 `逆向API或网页/三方服务器中转` 实现白嫖，功能也强。**但容易封号，那群作者也没写风险。我不敢用！**
+- DeepSeek Harness 等正规 Agent —— 它们功能都比本项目强大。**但它们都要 API-Key、都要花钱买 token**。
+- 反代 等不合规的 Agent —— 它们通过 逆向API或网页/三方服务器中转 实现白嫖，功能也强。**但容易封号，那群作者也没写风险。我不敢用！**
 
     ```
     我又不搞啥企业级牛逼哄哄的 Agent 工作、也不专业搞计算机，
@@ -22,19 +22,19 @@
     然后问 deepseek 有啥想法...卧槽对啊，灵光一闪就有了这个项目。
     ```
 
-- 没错！本项目通过 `Edge浏览器-CDP调试/自动化` 实现了 **即能白嫖 token、封号概率又小！**；也可以通过正规的 API 调用，与 `DeepSeek Harness` 相比：相同工程下 **消耗 token 更少、给出结果更快！**
+- 没错！本项目通过 **Edge浏览器-CDP调试/自动化** 实现了 即能白嫖 token、封号概率又小！；也有正规的 API 调用功能，**与 DeepSeek Harness 相比**：相同工程下 消耗 token 更少、给出结果更快！
 
-- EAgent 和 反代 不同：我没有第三方中转、没逆向 API/网页！本质是自动化模拟人类操作的脚本。让 `DeepSeek` 网页版 —— 编辑电脑文件、看你电脑屏幕、控你键盘鼠标、编辑 Excel/Word、甚至当QQ微信机器人 `(不建议)`。只要敢想，还能更多！
+- EAgent 和 反代 不同：我没有第三方中转、没逆向 API/网页！本质是自动化模拟人类操作的脚本。让 DeepSeek 网页版 —— 编辑电脑文件、看你电脑屏幕、控你键盘鼠标、编辑 Excel/Word、甚至当QQ微信机器人 (不建议)。只要敢想，还能更多！
 
 
 
 
 ## 3. 快速使用
 - 下载文件：[点我下载](https://github.com/YaoGaoChaoLe/EAgent/releases)
-- 右键 `EAgent.exe`，以管理员身份运行。`而不是直接双击打开`
-- 进入程序，点击 `选择工作目录` 按钮，选择一个目录。
+- 右键 EAgent.exe，以管理员身份运行。而不是直接双击打开
+- 进入程序，点击 选择工作目录 按钮，选择一个目录。
 - 然后会自动打开 Edge 浏览器。请自行登录后，才能进行下一步操作。
-- 在 EAgent 中点击 `开始新对话` 。等待 Ai 分析提示词...
+- 在 EAgent 中点击 开始新对话 。等待 Ai 分析提示词...
 - 到你回复它了 —— 用 EAgent 发消息，而**不是用网页版发消息**。 `网页版的唯一作用就是给你看的，而不是发消息的。`
 - 演示视频：[BiliBili](https://www.bilibili.com/video/BV1YjykzqE9i/)
 ---
@@ -45,13 +45,13 @@
 
 ## 4. 声明
 
-- 如果用 `网页版功能`：请合理调整延迟，防止高频对话。**滥用本项目** 可能会被封号,详见 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)。（梯子，邮箱注册，无限账号，懂得都懂）
+- 如果用 网页版功能：请合理调整延迟，防止高频对话。**滥用本项目** 可能会被封号,详见 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)。（梯子，邮箱注册，无限账号，懂得都懂）
 
-- 本项目由 `e语言` 编写。它的狗屎编译器会让某安全软件视为病毒，请添加信任。我保证：
+- 本项目由 E语言 编写。它的狗屎编译器会让某安全软件视为病毒，请添加信任。我保证：
     - **1、本项目自身不会带有任何恶意代码，请放心使用。**
     - 2、每次发布新版，我都会附带 **当前最新** 的样本检测报告：
 
         [微步云沙箱-2026.12.5](https://s.threatbook.com/report/file/d92fa2d93591d59ef0cbe5f33388ddbf9d9469b4b9f5a80434945351451b7521)、[360沙箱-2026.12.5](https://ata.360.net/report/895694596118528)
 
 - 轻量级设计，整体仅一个 5 MB都不到exe文件，个人小玩具，仅供学习交流。
-- 本项目始于 2026/10/8，处于开发阶段，欢迎提交 [issue](https://github.com/YaoGaoChaoLe/EAgent/issues)。开源仓库 [在这](https://github.com/YaoGaoChaoLe/EAgent/)，遵循 `GPL-3.0` 协议，你用本项目造成任何结果，作者不负任何责任。。
+- 本项目始于 2026/10/8，处于开发阶段，欢迎提交 [issue](https://github.com/YaoGaoChaoLe/EAgent/issues)。开源仓库 [在这](https://github.com/YaoGaoChaoLe/EAgent/)，遵循 GPL-3.0 协议，你用本项目造成任何结果，作者不负任何责任。。
