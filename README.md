@@ -51,7 +51,7 @@
     - **1、本项目自身不会带有任何恶意代码，请放心使用。**
     - 2、每次发布新版，我都会附带 **当前最新** 的样本检测报告：
 
-        [微步云沙箱-2026.12.5](https://s.threatbook.com/report/file/d92fa2d93591d59ef0cbe5f33388ddbf9d9469b4b9f5a80434945351451b7521)、[360沙箱-2026.12.5](https://ata.360.net/report/895694596118528)
+        [微步云沙箱-2026.12.13](https://s.threatbook.com/report/file/6f98c730a1c150651b5149993e86677aa9d46c6ccc3aeee4ee2dff30182639e3)
 
 - 轻量级设计，整体仅一个 5 MB都不到exe文件，个人小玩具，仅供学习交流。
 - 本项目始于 2026/10/8，处于开发阶段，欢迎提交 [issue](https://github.com/YaoGaoChaoLe/EAgent/issues)。开源仓库 [在这](https://github.com/YaoGaoChaoLe/EAgent/)，遵循 GPL-3.0 协议，你用本项目造成任何结果，作者不负任何责任。。
