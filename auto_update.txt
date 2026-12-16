@@ -1,4 +1,4 @@
-最新发布日期_[2026年12月5日]_最新发布日期
+最新发布日期_[2026年12月16日]_最新发布日期
 
 更新日志_[
 \n- API 支持 Anthropic 兼容格式
@@ -7,4 +7,4 @@
 \n- 修复已知问题
 ]_更新日志
 
-下载链接_[https://github.com/YaoGaoChaoLe/EAgent/releases/download/2026.12.13/EAgent.7z]_下载链接
+下载链接_[https://gitee.com/YaoGaoChaoLe/EasyDownload/releases/download/v1.0.0.0/EAgent.zip]_下载链接
