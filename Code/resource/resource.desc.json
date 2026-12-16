@@ -1,6 +1,10 @@
 ﻿{
-    "API_ps": {
-        "Comment": "用API调用",
+    "API_ps_Anthropic": {
+        "Comment": "用API调用_Anthropic",
+        "IsPublic": false
+    },
+    "API_ps_OpenAI": {
+        "Comment": "用API调用_OpenAI",
         "IsPublic": false
     },
     "Ds_ps1": {

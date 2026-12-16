@@ -1,10 +1,10 @@
 最新发布日期_[2026年12月5日]_最新发布日期
 
 更新日志_[
-\n版本号：2026年12月2日，存在严重风控漏洞。
-\n现已修复，不要再用这版了，请更新！
-\n https://github.com/YaoGaoChaoLe/EAgent/issues/54
-\n https://github.com/YaoGaoChaoLe/EAgent/releases
+\n- API 支持 Anthropic 兼容格式
+\n- API请求的错误处理
+\n- 随机延迟 默认为开启
+\n- 修复已知问题
 ]_更新日志
 
 下载链接_[https://github.com/YaoGaoChaoLe/EAgent/releases/download/2026.12.13/EAgent.7z]_下载链接
