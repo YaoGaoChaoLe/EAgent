@@ -223,64 +223,68 @@ if ($Files.Count -gt 0) {
     Start-Sleep -Seconds 3
 }
 
-$msgJson = $Message | ConvertTo-Json -Compress
-$injectJs = $SelJs + @"
+$focusJs = $SelJs + @"
 (function(){
-    var msg = $msgJson;
     var ta = pick('input')[0];
     if(!ta) return JSON.stringify({ok:false, err:'no textarea'});
     ta.focus();
-    var s = Object.getOwnPropertyDescriptor(window.HTMLTextAreaElement.prototype, 'value').set;
-    s.call(ta, msg);
-    ta.dispatchEvent(new Event('input',{bubbles:true}));
-    ta.dispatchEvent(new Event('change',{bubbles:true}));
-    return JSON.stringify({ok:true, len:ta.value.length});
+    ta.select();
+    return JSON.stringify({ok:true});
 })()
 "@
 Dbg ("注入消息 长度={0}" -f $Message.Length) 'Cyan'
-$r = CDP $injectJs
+$r = CDP $focusJs
 if (-not $r -or $r -notmatch '"ok":true') {
+    Write-Output "ERROR: inject failed ($r)"
+    $ws.Dispose(); exit 1
+}
+$ins = CDPCall 'Input.insertText' @{ text = $Message } 15000
+if ($null -eq $ins) {
+    Write-Output "ERROR: inject failed (Input.insertText)"
+    $ws.Dispose(); exit 1
+}
+$verifyJs = $SelJs + @"
+(function(){
+    var ta = pick('input')[0];
+    if(!ta) return JSON.stringify({ok:false, err:'no textarea'});
+    return JSON.stringify({ok:true, len:(ta.value||'').length});
+})()
+"@
+$r = CDP $verifyJs
+$expectLens = @($Message.Length, (($Message -replace "`r`n", "`n") -replace "`r", "`n").Length)
+$injectOk = $false
+if ($r) {
+    try {
+        $vj = $r | ConvertFrom-Json
+        if ($vj.ok -and ($expectLens -contains [int]$vj.len)) { $injectOk = $true }
+    } catch {}
+}
+if (-not $injectOk) {
     Write-Output "ERROR: inject failed ($r)"
     $ws.Dispose(); exit 1
 }
 Write-Output "INJECTED"
 
-Start-Sleep -Milliseconds 300
+# 注入完成到按 Enter 之间随机等待 300~1000ms（含 1000），避免固定发送节奏
+Start-Sleep -Milliseconds (Get-Random -Minimum 300 -Maximum 1001)
 
-if ([string]::IsNullOrEmpty($Message)) {
-    $sendJs = $SelJs + @"
-(function(){
-    var btns = pick('sendBtn');
-    var btn=null,w=window.innerWidth,h=window.innerHeight;
-    for(var i=0;i<btns.length;i++){
-        var el=btns[i];
-        if(el.offsetParent===null) continue;
-        var r=el.getBoundingClientRect();
-        if(r.x<w*0.5||r.y<h*0.6) continue;
-        btn=el;
-    }
-    if(!btn) return 'NO_BTN';
-    btn.click();
-    return 'SENT';
-})()
-"@
-} else {
-    $sendJs = $SelJs + @"
+# 无论是否有文本、是否带附件，统一走输入框的回车发送路径
+$sendJs = $SelJs + @"
 (function(){
     var ta = pick('input')[0];
     if(!ta) return 'NO_TA';
     ta.focus();
-    function ev(t){
-        var e = new KeyboardEvent(t, {key:'Enter', code:'Enter', keyCode:13, which:13, bubbles:true, cancelable:true});
-        ta.dispatchEvent(e);
-    }
-    ev('keydown'); ev('keypress'); ev('keyup');
-    return 'SENT';
+    return 'FOCUSED';
 })()
 "@
-}
-Dbg ("执行发送 模式={0}" -f $(if ([string]::IsNullOrEmpty($Message)) { '按钮点击' } else { '输入框回车' })) 'Cyan'
+Dbg ("执行发送 模式={0}" -f '输入框回车') 'Cyan'
 $r = CDP $sendJs
+if ($r -eq 'FOCUSED') {
+    $kd = CDPCall 'Input.dispatchKeyEvent' @{ type='keyDown'; key='Enter'; code='Enter'; windowsVirtualKeyCode=13; nativeVirtualKeyCode=13; text="`r"; unmodifiedText="`r" }
+    Start-Sleep -Milliseconds 30
+    $ku = CDPCall 'Input.dispatchKeyEvent' @{ type='keyUp'; key='Enter'; code='Enter'; windowsVirtualKeyCode=13; nativeVirtualKeyCode=13 }
+    if ($null -ne $kd -and $null -ne $ku) { $r = 'SENT' } else { $r = 'KEY_FAIL' }
+}
 if ($r -ne 'SENT') {
     Write-Output "ERROR: send failed ($r)"
     $ws.Dispose(); exit 1
