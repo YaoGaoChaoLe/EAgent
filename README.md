@@ -45,13 +45,13 @@
 
 ## 4. 声明
 
-- 如果用 网页版功能：请合理调整延迟，防止高频对话。本项目触及 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)，是否使用自行斟酌。（无限邮箱→挂梯子→邮箱注册ds号，实现无限ds号。懂得都懂）
+- 如果用 网页版功能：请合理调整延迟，防止高频对话。本项目违反 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)，是否使用自行斟酌。（无限邮箱→挂梯子→邮箱注册ds号，实现无限ds号。懂得都懂）
 
 - 本项目由 E语言 编写。它的狗屎编译器会让某安全软件视为病毒，请添加信任。我保证：
     - **1、本项目自身不会带有任何恶意代码，请放心使用。**
     - 2、每次发布新版，我都会附带 **当前最新** 的样本检测报告：
 
-        [微步云沙箱-2026年12月19日](https://s.threatbook.com/report/file/acb7f3be6af3ab54ed1fd9e88ed5dbdc681d38387e76994c63969a569ee7c684)
+        [微步云沙箱-2026年12月22日](https://s.threatbook.com/report/file/130fc3e5ec0e758550261ef4f481605f9e1889e8efd2499ea10f61835d2a525b)
 
 - 轻量级设计，整体仅一个 5 MB都不到exe文件，个人小玩具，仅供学习交流。
-- 本项目始于 2026/10/8，处于开发阶段，欢迎提交 [issue](https://github.com/YaoGaoChaoLe/EAgent/issues)。开源仓库 [在这](https://github.com/YaoGaoChaoLe/EAgent/)，遵循 GPL-3.0 协议，你用本项目造成任何结果，作者不负任何责任。。
+- 本项目始于 2026/10/8，死于 2026/12/22。你用本项目造成任何结果，作者不负任何责任。
