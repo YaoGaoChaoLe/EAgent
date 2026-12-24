@@ -1,6 +1,6 @@
 ---
-name: report
-about: 提交建议，便于改进
+name: 默认模板 / Default template
+about: 语言：简体中文 | 提交建议 便于改进
 title: ''
 labels: ''
 assignees: YaoGaoChaoLe
