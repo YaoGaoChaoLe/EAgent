@@ -3,8 +3,6 @@
 0 tokens、0门槛 、轻量级 | 基于 DeepSeek 网页版制作的 Agent —— 让 deepseek "操控"你的电脑
 
 > EAgent 有两个版本：A版 和 M版。另见 [EAgent-M版](https://github.com/YaoGaoChaoLe/EAgent/tree/manual)。
-> 
-> A自动化 但不合规。 M纯人工 合规但废手。
 
 
 ## 1. 环境要求
