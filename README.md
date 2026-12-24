@@ -58,3 +58,4 @@
 
 - 轻量级设计，整体仅一个 5 MB都不到exe文件，个人小玩具，仅供学习交流。
 - 本项目始于 2026/10/8。你用本项目造成任何结果，作者不负任何责任。
+> EAgent 有两个版本：A版 和 M版。另见 [EAgent-M版](https://github.com/YaoGaoChaoLe/EAgent/tree/manual)。
