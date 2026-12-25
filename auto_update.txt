@@ -1,31 +1,30 @@
-最新发布日期_[2026年12月22日]_最新发布日期
+最新发布日期_[2026年12月25日]_最新发布日期
 
 更新日志_[
-2026年12月22日
-\n- 删除失效功能【自动触发"继续生成"】
-\n- 修改 默认提示词，且【每轮自动附加】改成【每3或4轮自动附加】
-\n- 修改 自动发给ai的报错提示
-\n- 修改 核心脚本，从【合成按键触发发送】改成【CDP模拟按键发送】
-\n- 修复 急停bug
+
+\n- 修改默认提示词，以纯代码块输出不稳定。
+\n- EAgent新出了 M版！删除了所有自动化代码，完全符合《DeepSeek用户协议》！
+\n    请访问：https://github.com/YaoGaoChaoLe/EAgent/
+
 ]_更新日志
-下载链接_[https://github.com/YaoGaoChaoLe/EAgent/releases/download/2026.1222/EAgent.zip]_下载链接
+下载链接_[https://github.com/YaoGaoChaoLe/EAgent/releases/download/2026.1225/EAgent.zip]_下载链接
 
 
 
 
 
-A最新版_[2026年12月22日]_A最新版
+A最新版_[2026年12月25日]_A最新版
 A下载链接_[]_A下载链接
 A日志_[
-
+\n- 修改默认提示词，以纯代码块输出不稳定。
+\n- EAgent新出了 M版！删除了所有自动化代码，完全符合《DeepSeek用户协议》！
+\n    请访问：https://github.com/YaoGaoChaoLe/EAgent/
 ]_A日志
-
 
 //
 
-
-M最新版_[2026年12月22日]_M最新版
+M最新版_[2026年12月25日]_M最新版
 M下载链接_[]_M下载链接
 M日志_[
-
+\n- EAgent-M 第一个版本
 ]_M日志
