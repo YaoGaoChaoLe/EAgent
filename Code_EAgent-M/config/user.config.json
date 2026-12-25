@@ -2,8 +2,8 @@
     "Address": "",
     "Author": "https://github.com/YaoGaoChaoLe/",
     "BuilderVersion": {
-        "Major": 0,
-        "Minor": 0
+        "Major": 1,
+        "Minor": 1
     },
     "CompilePlugins": "",
     "Copyright": "https://github.com/YaoGaoChaoLe/",
@@ -14,8 +14,8 @@
     "Homepage": "",
     "Name": "EAgent-M",
     "ReleaseVersion": {
-        "Major": 26,
-        "Minor": 1225
+        "Major": 1,
+        "Minor": 1
     },
     "TelephoneNumber": "",
     "WriteVersion": true,
