@@ -6,11 +6,11 @@
 
 ## 1. 来源
 
-A版（EAgent-A），有个核心功能：自动化脚本向DeeSeek网页 爬取/发送 内容。
+- A版（EAgent-A），有个核心功能：自动化脚本向DeeSeek网页 爬取/发送 内容。
 
-很方便啊，缺点是违反[《DeepSeek 用户协议》](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)，代价是可能的封号。
+    很方便啊，缺点是违反[《DeepSeek 用户协议》](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)，代价是可能的封号。
 
-M版（EAgent-M）：基于 A版 删了自动代码，纯人工复制粘贴、完全合规！
+- M版（EAgent-M）：基于 A版 删了自动代码，纯人工复制粘贴、完全合规！
 
 
 ## 2. 实现原理
