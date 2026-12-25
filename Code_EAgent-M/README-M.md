@@ -1,4 +1,4 @@
-# EAgent - M版（Manual）
+# M版（Manual）
 
 这是 A版 的分支
 
