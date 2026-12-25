@@ -23,3 +23,5 @@ A版（EAgent-A），有个核心功能：自动化脚本向DeeSeek网页 爬取
 ---
 
 <img width="500" height="547" alt="2" src="https://github.com/user-attachments/assets/28affbf2-f743-452c-94e6-19f0f98c5cf4" />
+
+> 不论是行为还是代码，都遵从《DeepSeek 用户协议》。但ds的风控是否会按照其协议封禁？不知道。
