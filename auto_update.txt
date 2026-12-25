@@ -10,7 +10,7 @@
 
 
 A最新版_[2026.1226.0347]_A最新版
-A下载链接_[11111]_A下载链接
+A下载链接_[https://github.com/YaoGaoChaoLe/EAgent/releases/download/2026.1226/EAgent.zip]_A下载链接
 A日志_[
 \n重构两段代码，主要目的是规避不合法语言：
 \n	1、重构了 A版 和 M版 的工具语法
@@ -21,7 +21,7 @@ A日志_[
 //
 
 M最新版_[2026.1226.0347]_M最新版
-M下载链接_[222222]_M下载链接
+M下载链接_[https://github.com/YaoGaoChaoLe/EAgent/releases/download/2026.1226/EAgent.zip]_M下载链接
 M日志_[
 \n重构两段代码，主要目的是规避不合法语言：
 \n	1、重构了 A版 和 M版 的工具语法
