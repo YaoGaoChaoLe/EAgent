@@ -47,7 +47,7 @@
 
 ## 4. 声明
 
-- 如果用 网页版功能：请合理调整延迟，防止高频对话。本项目违反 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)，是否使用自行斟酌。（无限邮箱→挂梯子→邮箱注册ds号，实现无限ds号。懂得都懂）
+- 仅限于 EAgent-A 版，如果用 网页版功能：请合理调整延迟，防止高频对话。本项目违反 [DeepSeek 用户协议](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)，是否使用自行斟酌。（无限邮箱→挂梯子→邮箱注册ds号，实现无限ds号。懂得都懂）
 
 - 本项目由 E语言 编写。它的狗屎编译器 + 静态编译，会让某安全软件视为病毒，请添加信任。
     - 我保证：**本项目自身不会带有任何恶意代码，请放心使用。**
