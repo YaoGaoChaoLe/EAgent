@@ -15,13 +15,17 @@
 
 ## 2. 实现原理
 
+<img width="3730" height="1180" alt="1" src="https://github.com/user-attachments/assets/d2d3cd1e-c319-4c77-9018-364a32db5a72" />
+
+---
+
 发提示词给AI，它将以特定的格式输出内容，含有 powershell 代码
 
 我们手动复制AI输出的内容，粘贴到软件中。
 
 软件会把含有的 powershell 代码解析出来，然后运行这个powershell、把运行结果拷贝到粘贴板中
 
-最后我们再粘贴给AI。如此循环
+最后再手动把运行结果粘贴给AI。如此循环
 
 ## 3. 完全合规，但 DeepSeek傻逼风控系统 他妈的不认账
 
