@@ -1,6 +1,6 @@
 # EAgent - A版（Auto）
 
-0 tokens、0门槛 、轻量级 | 基于 DeepSeek 网页版制作的 Agent —— 让 deepseek "操控"你的电脑（不仅限于deepseek，也支持其它AI网页）
+在免费的网页版AI中使用Agent，而不是付费的API token | 让网页版AI “操控” 本地电脑
 
 > EAgent 有两个版本：A版 和 M版。另见 [EAgent-M版](https://github.com/YaoGaoChaoLe/EAgent/blob/main/Code_EAgent-M/README-M.md)。
 
