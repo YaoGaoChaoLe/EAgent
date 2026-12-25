@@ -2,8 +2,7 @@
 
 0 tokens、0门槛 、轻量级 | 基于 DeepSeek 网页版制作的 Agent —— 让 deepseek "操控"你的电脑
 
-> EAgent 有两个版本：A版 和 M版。另见 [EAgent-M版](https://github.com/YaoGaoChaoLe/EAgent/tree/manual)。
-
+> EAgent 有两个版本：A版 和 M版。另见 [EAgent-M版](https://github.com/YaoGaoChaoLe/EAgent/Code_EAgent-M/README-M.md)。
 
 ## 1. 环境要求
 - 仅支持 Win 10~11 操作系统
@@ -54,8 +53,11 @@
     - **1、本项目自身不会带有任何恶意代码，请放心使用。**
     - 2、每次发布新版，我都会附带 **当前最新** 的样本检测报告：
 
-        [微步云沙箱-2026年12月22日](https://s.threatbook.com/report/file/130fc3e5ec0e758550261ef4f481605f9e1889e8efd2499ea10f61835d2a525b)
+        [微步云-M版-2026.1225](https://s.threatbook.com/report/file/a809e9a063dc0a641f91296d74cea5013fd9b22606f8af3e71410eba880db1e6)
+
+        [微步云-A版-2026.1225](https://s.threatbook.com/report/file/23c086753d5e1222cea99c1747a0c435178118548439518891b43a8d8e687395)
 
 - 轻量级设计，整体仅一个 5 MB都不到exe文件，个人小玩具，仅供学习交流。
 - 本项目始于 2026/10/8。你用本项目造成任何结果，作者不负任何责任。
-> EAgent 有两个版本：A版 和 M版。另见 [EAgent-M版](https://github.com/YaoGaoChaoLe/EAgent/tree/manual)。
+
+> EAgent 有两个版本：A版 和 M版。另见 [EAgent-M版](https://github.com/YaoGaoChaoLe/EAgent/Code_EAgent-M/README-M.md)。
