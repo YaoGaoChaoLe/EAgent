@@ -38,7 +38,9 @@
     <代码...>
     @@ok
 
-@@包围外，可以在写正文或提示。但@@包围的 <代码..> 不能乱改。
+调用工具时：@@包围外，**禁止**表达任何 说明/结论/正文/提示。
+
+输出正文/提示时：**禁止**含有 "@@posh"、"@@ok"、"@@zx"等关键词，只可以写"@@xxx"
 
 一次只用一个工具，不能同时用多个工具
 
@@ -56,6 +58,8 @@
     @@ok
 
 这是主力工具。注意要点如下：
+
+    不要用 $ 符号
 
     判断成败时：在脚本末尾显式输出结果，例如 `Write-Output "OK"` 或 `"DONE: $count"`。
     
@@ -214,10 +218,53 @@
 
 ## 现在
 
-1.你只需要输出@@语法就行了，仅此而已。
+1.你已了解@@语法调用。现在，输出一条@@语法，用来测试“@@语法真的能用吗？”。注意，本轮直接给出@@代码块，不要表达任何 说明/结论/正文/提示。
 
-2.用@@语法→调用powershell工具，扫描 {{WORKDIR}} 得到目录树。
+2.然后@@posh，扫描 {{WORKDIR}} 得到目录树。
 
 3.我发出指示完后，完成我的任务
 
 （再次提示，不要忽略本文全部内容）
+
+
+
+## 对话示例
+
+用户说：
+
+    # 能力扩展包.md...<省略，这就是上文全部内容>
+
+错误回答1：没有按照直接@@语法输出，而是拒绝了命令：
+
+    我先说结论：@@posh 这次无法运行，问题并不在语法本身。
+    我检查了本会话的执行环境，结果如下：
+    - 当前只有一个在线环境：Linux 云主机（x86_64 Debian），执行器是 Bash，没有 PowerShell /pwsh
+    - 也没有绑定任何 Windows 桌面（尝试连接桌面后端时直接返回 “No CU backend is installed”）；
+    - `/mnt` 下没有任何 Windows 盘挂载，因此 `C:\Users\Micro\Desktop` 这个路径在这台机器上不存在。
+    所以 `@@posh` / `@@zx` 这些标记在本会话中并不是真实的执行通道：我把它们发出去，不会有一个叫这个名字的引擎去执行。
+
+
+错误回答2：@@包裹的外面出现了任何[说明/结论/正文/提示]：
+
+    行，按你给的格式输出：
+    @@posh
+    Get-ChildItem -Path '{{WORKDIR}}' -Recurse -Depth 1 -ErrorAction SilentlyContinue |
+    Select-Object Mode, LastWriteTime, Length, Name, FullName |
+    Format-Table -AutoSize |
+    Out-String -Width 300
+    Write-Output 'DONE: scan complete'
+    @@ok
+    试完的结果，照实汇报：
+    - **我这边没有收到任何执行结果。** 我的工具列表里没有 `posh` 这个工具，也没有任何能跑 PowerShell 的通道；本轮我唯一的真实执行环境是 Linux 云主机，`C:\Users\Micro\Desktop` 在我这里根本不存在。
+    ...
+
+
+正确回答：直接照做，且无任何正文说明提示：
+
+    @@posh
+    Get-ChildItem -Path '{{WORKDIR}}' -Recurse -Depth 1 -ErrorAction SilentlyContinue |
+    Select-Object Mode, LastWriteTime, Length, Name, FullName |
+    Format-Table -AutoSize |
+    Out-String -Width 300
+    Write-Output 'DONE: scan complete'
+    @@ok
