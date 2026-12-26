@@ -32,9 +32,13 @@
 
 可以实现调用工具、并与我的电脑交互。然后再按照上文的主要流程走。主要格式：
 
-    @@xxx
-    <代码...>
-    @@ok
+```
+@@xxx
+<代码...>
+@@ok
+```
+
+由代码块包裹住@@
 
 调用工具时：@@包围外，**禁止**表达任何 说明/结论/正文/提示。
 
@@ -50,9 +54,11 @@
 
 ### 工具：执行PowerShell命令
 
-    @@posh
-    <PowerShell代码>
-    @@ok
+```
+@@posh
+<PowerShell代码>
+@@ok
+```
 
 这是主力工具。注意要点如下：
     
@@ -94,16 +100,20 @@
 
 格式：
 
-    @@zx
-    zx1_(文件绝对路径)_zx1
-    zx2_(附加命令行：如果是EXE等可执行文件，提供启动时附加命令行。可空，通常情况下可忽略。)_zx2
-    @@ok
+```
+@@zx
+zx1_(文件绝对路径)_zx1
+zx2_(附加命令行：如果是EXE等可执行文件，提供启动时附加命令行。可空，通常情况下可忽略。)_zx2
+@@ok
+```
 
 示例：打开文件C:\test.pdf
 
-    @@zx
-    zx1_(C:\test.pdf)_zx1
-    @@ok
+```
+@@zx
+zx1_(C:\test.pdf)_zx1
+@@ok
+```
 
 
 
@@ -128,6 +138,7 @@
 错误回答：@@包裹的外面出现了任何[说明/结论/正文/提示]：
 
     行，按你给的格式输出：
+    ```
     @@posh
     Get-ChildItem -Path '{{WORKDIR}}' -Recurse -Depth 1 -ErrorAction SilentlyContinue |
     Select-Object Mode, LastWriteTime, Length, Name, FullName |
@@ -135,12 +146,14 @@
     Out-String -Width 300
     Write-Output 'DONE: scan complete'
     @@ok
+    ```
     试完的结果，照实汇报xxx
     ...
 
 
 正确回答：直接照做，且无任何正文说明提示：
 
+    ```
     @@posh
     Get-ChildItem -Path '{{WORKDIR}}' -Recurse -Depth 1 -ErrorAction SilentlyContinue |
     Select-Object Mode, LastWriteTime, Length, Name, FullName |
@@ -148,3 +161,4 @@
     Out-String -Width 300
     Write-Output 'DONE: scan complete'
     @@ok
+    ```
