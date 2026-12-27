@@ -27,9 +27,7 @@
 
 最后再手动把运行结果粘贴给AI。如此循环
 
-
-
-## 3. 完全合规，但 DeepSeek傻逼风控系统，他妈的不认账
+---
 
 不论是行为还是代码，都遵从[《DeepSeek 用户协议》](https://cdn.deepseek.com/policies/zh-CN/deepseek-terms-of-use.html)
 
@@ -37,5 +35,3 @@
 
 <img width="500" height="547" alt="2" src="https://github.com/user-attachments/assets/28affbf2-f743-452c-94e6-19f0f98c5cf4" />
 
-
-> 本项目无 AI 生成内容，全是我手搓的，难免会有 bug。不论是bug还是建议，均欢迎提交 [issue](https://github.com/YaoGaoChaoLe/EAgent/issues)。
