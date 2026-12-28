@@ -20,10 +20,12 @@ v2026.1226.0347
 
 //---
 
-M最新版_[2026.1226.2157]_M最新版
-M下载链接_[https://github.com/YaoGaoChaoLe/EAgent/releases/download/2026.1226.2157/EAgent.zip]_M下载链接
+M最新版_[2026.1229.0012]_M最新版
+M下载链接_[https://github.com/YaoGaoChaoLe/EAgent/releases/download/2026.1226.2157/M.EAgent_26.1229.0012.exe]_M下载链接
 M日志_[
-
+2026.1229.0012
+\n- 修改 默认提示词（M）
+\n
 v2026.1226.2157 - 正式版
 \n- 修改 提示词，兼容其它模型（A、M）
 \n- 修改 工具调用失败的错误处理（A、M）
