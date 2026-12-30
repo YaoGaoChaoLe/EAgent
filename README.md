@@ -3,6 +3,8 @@
 在免费的网页版AI中使用Agent，而不是付费的API token | 让网页版AI “操控” 本地电脑
 
 > EAgent 有两个版本：A版 和 M版。另见 [EAgent-M版](https://github.com/YaoGaoChaoLe/EAgent/blob/main/Code_EAgent-M/README-M.md)。
+>
+> 请注意，A版相对来说封号严重，已经死了。我推荐你使用M版。
 
 ## 1. 环境要求
 - 仅支持 Win 10~11 操作系统
